@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}Daily diaries{%endblock%}
+
+{% block body %}
+<h1>Daily diaries</h1>
+<div class="Todo">
+    <table>
+    <tr>
+        <th>Task</th>
+        
+        <th>Added</th>
+        
+        <th>Status</th>
+    </tr>
+    {% for taski in all_tasks %}
+    <tr>
+        <td>
+            {{taski['task']}}
+        </td>
+        
+        <td>
+            {{taski['time']}}
+        </td>
+        
+        <td>
+            <a href="/update/{{taski['_id']}}/">update</a>
+            <br>
+            <a href="/delete/{{taski['_id']}}/">delete</a>
+        </td>
+    </tr>
+    {%endfor%}
+    
+</table>
+<form action="/" method="post">
+    <input type="text" name="content" id="content">
+    <input type="submit" value="add task">
+</form>
+</div>
+{%endblock%}

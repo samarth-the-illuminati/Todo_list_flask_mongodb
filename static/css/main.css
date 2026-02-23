@@ -1,0 +1,19 @@
+body{  
+    margin: 0cm;
+    color:darkolivegreen;
+    font-size:medium;   
+    padding: 0cm;
+    font-family: cursive;
+    background-color: lavender;
+    
+}
+
+th,td{
+    border: 1px;
+    border-style: dashed;
+    border-collapse: collapse;
+}
+/* tr{
+    border: 2px;
+    border-style: dashed;
+} */

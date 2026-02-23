@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}Updating page{%endblock%}
+
+{% block body%}
+<form action="/update/{{taski['_id']}}/" method="post">
+    <input type="text" name="content" value="{{taski['task']}}">
+    <input type="submit" value="update task">
+</form>
+{%endblock%}
+
